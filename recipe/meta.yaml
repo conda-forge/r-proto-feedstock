@@ -4,7 +4,7 @@
 
 package:
   name: r-proto
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: proto_{{ version }}.tar.gz
@@ -17,7 +17,7 @@ source:
 
 build:
   noarch: generic
-  number: 2007
+  number: 2008
 
 
   rpaths:
